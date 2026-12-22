@@ -1,0 +1,5 @@
+temperature_range,recorded_hours,average_hourly_rentals
+Below 10 C,6144,109.49
+10 to below 20 C,5145,189.88
+20 to below 30 C,5193,260.02
+30 C and above,897,326.35

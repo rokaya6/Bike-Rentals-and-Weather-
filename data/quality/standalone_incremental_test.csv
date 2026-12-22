@@ -1,0 +1,4 @@
+stage,loaded_rows,warehouse_rows,expected_loaded,expected_total,passed
+initial_load,17355,17355,17355,17355,True
+new_batch,24,17379,24,17379,True
+repeat,0,17379,0,17379,True

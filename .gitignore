@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.zip
+/data/bronze/
+/data/silver/
+/data/gold/
+/incremental_demo/

@@ -1,0 +1,5 @@
+table_name,row_count
+dim_date,731
+dim_hour,24
+fact_bike_rentals,17379
+quarantine,0

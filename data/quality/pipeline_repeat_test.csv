@@ -1,0 +1,5 @@
+table_name,first_run,second_run,same_count
+dim_date,731,731,True
+dim_hour,24,24,True
+fact_bike_rentals,17379,17379,True
+quarantine,0,0,True

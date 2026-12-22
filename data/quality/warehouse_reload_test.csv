@@ -1,0 +1,4 @@
+table_name,before,after,same_count
+dim_date,731,731,True
+dim_hour,24,24,True
+fact_bike_rentals,17379,17379,True
